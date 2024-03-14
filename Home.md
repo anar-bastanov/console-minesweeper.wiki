@@ -50,7 +50,7 @@ The program will try to validate every possible user input and print an error me
 
 ## Quit
 
-After having some fun and enjoying the game, players can exit the game with the option `Q` from the main menu.
+After having some fun and enjoying the game, the player can exit the game with the option `Q` from the main menu.
 
 ---
 ![Quit](https://github.com/alphaanar/console-minesweeper/blob/main/res/quit.png)
