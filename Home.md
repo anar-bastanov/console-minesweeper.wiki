@@ -8,7 +8,7 @@ Our task was to get something together in two weeks that looks like and works li
 
 ## Launch
 
-The game starts with a little window greeting the player. The text slowly fills in and later it asks for a key press. Pressing `Enter` takes the player to the main menu. A short animation is performed before the main menu is listed. A big flashing sign at the top of the screen displays the title of the game with a short animation using a "sliding window" effect and a loading bar below. Note that we make extensive use of [box-drawing characters](https://en.wikipedia.org/wiki/Box-drawing_character) to draw grids and borders, [ANSI escape codes](https://en.wikipedia.org/wiki/ANSI_escape_code) to manipulate foreground colors, background colors, and text styles, and [Unicode emojis](https://en.wikipedia.org/wiki/Emoji#In_Unicode) to represent various objects.
+The game starts with a little window greeting the player. The text slowly fills in and later it asks for a key press. Pressing `Enter` takes the player to the main menu. A short animation is performed before the main menu is listed. A big flashing sign at the top of the screen displays the game title with a short animation using a "sliding window" effect and a loading bar below. Note that we make extensive use of [box-drawing characters](https://en.wikipedia.org/wiki/Box-drawing_character) to draw grids and borders, [ANSI escape codes](https://en.wikipedia.org/wiki/ANSI_escape_code) to manipulate foreground colors, background colors, and text styles, and [Unicode emojis](https://en.wikipedia.org/wiki/Emoji#In_Unicode) to represent various objects.
 
 ---
 ![Launch](https://github.com/alphaanar/console-minesweeper/blob/main/res/launch.gif)
@@ -16,7 +16,7 @@ The game starts with a little window greeting the player. The text slowly fills 
 
 ## Menus & Prompts & Input Validation
 
-All menus generally list all the options and actions you can perform with their brief descriptions. One important nuance here is that the player needs to enter options as plain texts, while some might expect it to listen for key presses. For consistency reasons, we have grouped texts into four categories in terms of their purpose:
+All menus generally list all the options and actions you can perform with their brief descriptions. One important nuance is that the player needs to enter options as plain texts, while some might expect it to listen for key presses. For consistency reasons, we have grouped texts into four categories in terms of their purpose:
 
 * `#` - Preceeds a comment or a block of info.
 * `>` - Preceeds a prompt and then user input.
@@ -39,3 +39,11 @@ The program will try to validate every possible user input and print an error me
 ---
 ![Menu](https://github.com/alphaanar/console-minesweeper/blob/main/res/menu.gif)
 ---
+
+## Grid Size
+
+## Mine Count
+
+## Gameplay
+
+## Quit
