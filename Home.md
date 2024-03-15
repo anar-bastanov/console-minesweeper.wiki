@@ -32,7 +32,7 @@ Different texts will also be colored differently:
 | Warning        | ![#4EC9B0](https://placehold.it/15/4EC9B0?text=) #4EC9B0 |
 | Error          | ![#FF6666](https://placehold.it/15/FF6666?text=) #FF6666 |
 | Number         | ![#EB7669](https://placehold.it/15/EB7669?text=) #EB7669 |
-| Option         | ![#ffCB6B](https://placehold.it/15/ffCB6B?text=) #ffCB6B |
+| Option         | ![#FFCB6B](https://placehold.it/15/FFCB6B?text=) #FFCB6B |
 
 The program will try to validate every possible user input and print an error message in case of a failure; users can re-enter their input after an error. Inputs are parsed case-insensitively, i.e. it does not matter whether `a` or `A` is entered. Prompts that require multiple arguments use white-space characters as delimiters (except for newline characters); additionally, all extra characters are trimmed and ignored. Below you can see a list of all options in the main menu (`#`), a prompt for the user (`>`), and a series of error messages for different reasons (`!`):
 
