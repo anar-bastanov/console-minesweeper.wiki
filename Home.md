@@ -42,9 +42,21 @@ The program will try to validate every possible user input and print an error me
 
 ## Grid Size
 
+Players can customize the size of the grid depending on their proficiency via the option `S`. It will show the current size of the grid, how many of the cells in the grid are mines, and a few more options. In the mobile version of Google's Minesweeper, there are only 3 difficulty levels. A player can either choose one of the provided templates or set a custom grid size. The grid cannot be too small or too large. Entering no values applies no changes and takes the player back to the menu. The default difficulty is set to medium.
 
+---
+![Grid Size](https://github.com/alphaanar/console-minesweeper/blob/main/res/grid-size.png)
+---
 
 ## Mine Count
+
+Since there are two types of mines, there are two options, `M` and `R`, to adjust them separately. It will show the current mine count, average mine density, and three difficulty modes. It is also possible to set a custom mine count, but the density cannot be too low or too high. The ratio of normal mines to rewind mines must be balanced as well.
+
+---
+![Mine Count](https://github.com/alphaanar/console-minesweeper/blob/main/res/mine-count.png)
+---
+![Rewind Mine Count](https://github.com/alphaanar/console-minesweeper/blob/main/res/rewind-mine-count.png)
+---
 
 ## Gameplay
 
