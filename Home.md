@@ -60,6 +60,55 @@ Since there are two types of mines, there are two options, `M` and `R`, to adjus
 
 ## Gameplay
 
+After entering the option `P`, the game will immediately start and a bunch of things will appear on the screen:
+
+1. Flag Count: Initially set to the total mine count, denotes how many flags the player supposedly has at any moment, but can drop below zero if flags are misplaced.
+2. Timer: This starts ticking continuously right after the first cell is revealed and updates on the screen alongside the grid after any move is performed.
+3. The field: An `n` by `m` grid labeled from all four sides with zero-based and single-digit coordinates displaying the game state.
+4. List of auxiliary actions:
+    * In cases of despair, the player can enter `D` to end the game and reveal all the mines on the grid.
+    * The option `R` is to end the current game and start over with a different placement of mines.
+    * For some reason, the player can instantly end the game, lose all their progression, and return to the main menu.
+5. Input line: Players can enter either the coordinates of a new move or one of the options for auxiliary actions.
+
+Mines are generated after the first move, hence the first opened cell is always empty. Players can provide the third argument `F` after two coordinates to mark a cell as flagged instead of opening it. The first move cannot be a flag. There are four key features to consider:
+
+* Opening a cell that has zero mines around it triggers a cascade effect and automatically reveals neighboring cells.
+* Opening an already opened cell with a labeled number exactly equal to the number of flagged cells around it reveals its neighboring cells.
+* Flagging an already opened cell with a labeled number exactly equal to the number of revealed cells around it flags its neighboring cells.
+* Selecting a flagged cell unflags it.
+
+---
+![Gameplay](https://github.com/alphaanar/console-minesweeper/blob/main/res/gameplay.png)
+---
+
+Assume the player accidentally unrevealed a cell with a mine. From here, they can make a decision:
+
+a. Enter `Z` to close the cell and continue playing as if nothing happened.
+b. Enter blank to reveal all the mines and start over.
+
+---
+![Blunder](https://github.com/alphaanar/console-minesweeper/blob/main/res/blunder.png)
+---
+
+Revealing mines look like this:
+
+---
+![Reveal All Mines](https://github.com/alphaanar/console-minesweeper/blob/main/res/reveal-all-mines.gif)
+---
+
+The player wins the moment when they reveal all the cells that have no mines on them. Victory looks like this:
+
+---
+![Reveal All Mines](https://github.com/alphaanar/console-minesweeper/blob/main/res/victory.gif)
+---
+
+Rewind mines are a special type of mine that closes all the neighboring cells in a 5x5 chunk and randomly shuffles all the normal mines in that area. Triggering them does not cause the player to lose, they only reset some of the player's progression.
+
+---
+![Rewind Mine](https://github.com/alphaanar/console-minesweeper/blob/main/res/rewind-mine.png)
+---
+
 ## Quit
 
 After having some fun and enjoying the game, the player can exit the game with the option `Q` from the main menu.
