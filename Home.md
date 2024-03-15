@@ -84,8 +84,9 @@ Mines are generated after the first move, hence the first opened cell is always 
 
 Assume the player accidentally unrevealed a cell with a mine. From here, they can make a decision:
 
-a. Enter `Z` to close the cell and continue playing as if nothing happened.
-b. Enter blank to reveal all the mines and start over.
+A) Enter `Z` to close the cell with a mine and continue playing as if nothing happened.
+
+B) Enter blank to reveal all the mines and start over.
 
 ---
 ![Blunder](https://github.com/alphaanar/console-minesweeper/blob/main/res/blunder.png)
