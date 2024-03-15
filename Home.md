@@ -103,7 +103,7 @@ The player wins the moment when they reveal all the cells that have no mines on 
 ![Reveal All Mines](https://github.com/alphaanar/console-minesweeper/blob/main/res/victory.gif)
 ---
 
-Rewind mines are a special type of mine that closes all the neighboring cells in a 5x5 chunk and randomly shuffles all the normal mines in that area. Accidentally triggering them does not cause the player to lose, they only reset some of the player's progression.
+Rewind mines are a special type of mine that closes all the neighboring cells in a 5x5 chunk and randomly shuffles all the normal mines in that area. Accidentally triggering them does not cause the player to lose, they only reset some of the player's progression. It can be harder to spot them because numbers on open cells only account for normal mines.
 
 ---
 ![Rewind Mine](https://github.com/alphaanar/console-minesweeper/blob/main/res/rewind-mine.png)
